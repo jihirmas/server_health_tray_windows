@@ -1,0 +1,17 @@
+[
+  {
+    "name": "api",
+    "letter": "A",
+    "url": "https://api.example.com/health"
+  },
+  {
+    "name": "worker",
+    "letter": "W",
+    "url": "https://worker.example.com/health"
+  },
+  {
+    "name": "database",
+    "letter": "D",
+    "url": "https://db.example.com/health"
+  }
+]

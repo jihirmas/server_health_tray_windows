@@ -10,6 +10,8 @@ A lightweight Windows system tray app that monitors multiple REST API health end
 
 ## How it looks
 
+![Three service icons in the system tray](assets/tray-overview.png)
+
 Each service appears as a colored circle with a letter in your system tray:
 
 | Color | Meaning |
@@ -18,7 +20,17 @@ Each service appears as a colored circle with a letter in your system tray:
 | Red   | Non-2xx response or connection failed |
 | Gray  | App is starting up |
 
-Right-click any icon for **Check now** or **Exit** (exits all icons at once).
+Hover over an icon to see the last status and check time:
+
+![Tooltip showing service name, HTTP status, and last check time](assets/tray-tooltip.png)
+
+Right-click any icon for **Check now** or **Exit** (exits all icons at once):
+
+![Right-click context menu](assets/tray-menu.png)
+
+When a service goes down, the icon turns red immediately on the next check:
+
+![Red icon showing a failed endpoint](assets/tray-error.png)
 
 ---
 
@@ -179,6 +191,7 @@ health-check-icons/
 ├── start.vbs                   # Silent launcher for Windows startup
 ├── requirements.txt
 ├── LICENSE
+├── assets/                     # Screenshots for README
 └── tests/
     └── test_server_health_tray.py
 ```

@@ -12,7 +12,7 @@ import pystray
 from pystray import MenuItem as item
 
 
-CHECK_INTERVAL_SECONDS = 30
+CHECK_INTERVAL_SECONDS = 300
 REQUEST_TIMEOUT_SECONDS = 5
 
 _BASE_DIR = pathlib.Path(__file__).parent
